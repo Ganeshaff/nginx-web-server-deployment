@@ -150,6 +150,6 @@ sudo docker restart nginx-web-server
 
 ---
 
-**Author:** Ganesh Kumar S.
+**Author:** GANESH KUMAR S.
 
 **Project Type:** Cloud Engineering Hands-on Lab
