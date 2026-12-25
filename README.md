@@ -1,7 +1,7 @@
 
 # Nginx Web Server Deployment Using Docker and Linux
 
-A hands-on Cloud Engineering project demonstrating how to deploy a custom animated website using Nginx, Docker, and Ubuntu Linux.
+A hands-on Cloud Engineering project demonstrating how to deploy a custom  website using Nginx, Docker, and Ubuntu Linux.
 
 > This is a local web server deployment project, not a production cloud hosting environment.
 
